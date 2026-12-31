@@ -1,10 +1,9 @@
-/** HA monogram: the H and the A share one stem, and one orange bar crosses both. Same drawing as public/logo.svg. */
+/** HA monogram: a navy stem whose crossbar meets an orange A, so the A is also the H's second leg. Same drawing as public/logo.svg. */
 export function Mark() {
   return (
-    <svg className="mark" viewBox="0 0 48 48" aria-hidden="true">
-      <rect width="48" height="48" rx="13" fill="#002565" />
-      <path d="M13 10v28M24 38V12.75h4.5a6.5 6.5 0 0 1 6.5 6.5V38" fill="none" stroke="#fff" strokeWidth="5.5" />
-      <path className="bar" d="M10.25 26h27.5" fill="none" stroke="#FD4D00" strokeWidth="5.5" pathLength={1} />
+    <svg className="mark" viewBox="1 2 48 44" aria-hidden="true">
+      <path fill="#002565" d="M4 6h9v15h6.6l-2.1 7H13v14H4z" />
+      <path className="a" fill="#FD4D00" d="M26 6h9l11 36h-9.4L30.5 20.5 24.4 42H15z" />
     </svg>
   );
 }
